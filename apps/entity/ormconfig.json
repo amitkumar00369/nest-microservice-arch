@@ -1,0 +1,13 @@
+[
+  {
+    "name": "default",
+    "type": "mysql",
+    "host": "159.198.64.166",
+    "port": 3306,
+    "username": "sindbad34usr",
+    "password": "DSg3#$&TR3nR",
+    "database": "",
+    "synchronize": false,
+    "entities": ["entities/*.js"]
+  }
+]
